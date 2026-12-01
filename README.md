@@ -10,7 +10,6 @@
 python php2shell_A1_tool.py --target <URL> [参数选项]
 可以使用 -h 参数查看完整的帮助信息：
 
-bash
 python php2shell_A1_tool.py -h
 参数说明
 --target TARGET：目标主机地址 (例: http://192.168.56.108)
@@ -30,5 +29,4 @@ python php2shell_A1_tool.py -h
 注意：如果需要使用带空格的复杂命令，请加上双引号，例如：--cmd "ls -liah"。
 
 示例
-bash
 python php2shell_A1_tool.py --target http://127.0.0.1 --LFIFILE vuln.php --depth 4 --lfi-param page --session-dir /tmp/sessions/ --cmd-param younce --cmd "whoami"
